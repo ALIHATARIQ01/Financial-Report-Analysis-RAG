@@ -1,0 +1,68 @@
+[
+  {
+    "company": "Amazon",
+    "cik": "0001018724",
+    "fiscal_year": 2023,
+    "form": "10-K",
+    "filing_date": "2024-02-02",
+    "report_date": "2023-12-31",
+    "accession": "0001018724-24-000008",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+    "local_path": "data/raw/sec_filings/Amazon_FY2023_10-K.html"
+  },
+  {
+    "company": "Amazon",
+    "cik": "0001018724",
+    "fiscal_year": 2024,
+    "form": "10-K",
+    "filing_date": "2025-02-07",
+    "report_date": "2024-12-31",
+    "accession": "0001018724-25-000004",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+    "local_path": "data/raw/sec_filings/Amazon_FY2024_10-K.html"
+  },
+  {
+    "company": "Apple",
+    "cik": "0000320193",
+    "fiscal_year": 2023,
+    "form": "10-K",
+    "filing_date": "2023-11-03",
+    "report_date": "2023-09-30",
+    "accession": "0000320193-23-000106",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+    "local_path": "data/raw/sec_filings/Apple_FY2023_10-K.html"
+  },
+  {
+    "company": "Apple",
+    "cik": "0000320193",
+    "fiscal_year": 2024,
+    "form": "10-K",
+    "filing_date": "2024-11-01",
+    "report_date": "2024-09-28",
+    "accession": "0000320193-24-000123",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+    "local_path": "data/raw/sec_filings/Apple_FY2024_10-K.html"
+  },
+  {
+    "company": "Microsoft",
+    "cik": "0000789019",
+    "fiscal_year": 2023,
+    "form": "10-K",
+    "filing_date": "2023-07-27",
+    "report_date": "2023-06-30",
+    "accession": "0000950170-23-035122",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+    "local_path": "data/raw/sec_filings/Microsoft_FY2023_10-K.html"
+  },
+  {
+    "company": "Microsoft",
+    "cik": "0000789019",
+    "fiscal_year": 2024,
+    "form": "10-K",
+    "filing_date": "2024-07-30",
+    "report_date": "2024-06-30",
+    "accession": "0000950170-24-087843",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+    "local_path": "data/raw/sec_filings/Microsoft_FY2024_10-K.html"
+  }
+]
