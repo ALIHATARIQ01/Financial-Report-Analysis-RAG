@@ -5,6 +5,8 @@ A question-answering assistant for SEC Form 10-K annual reports. It extracts **t
 explain the verified results with references to the original filings.
 
 Default companies: **Apple, Microsoft, Amazon** (2 most recent 10-Ks each = 6 reports).
+**Live demo:** [https://financial-report-analysis-rag-jnkc367nylnvgq48slqigz.streamlit.app/](https://financial-report-analysis-rag-jnkc367nylnvgq48slqigz.streamlit.app/)
+
 
 ## Features
 - SEC EDGAR downloader (10-K HTML + Submissions/Company Facts API, identifying User-Agent, rate limited)
